@@ -1,0 +1,5 @@
+# Text is LF in the index and in the working tree, on Windows too.
+* text=auto eol=lf
+
+# cmd.exe is the one thing here that wants CRLF.
+*.bat text eol=crlf

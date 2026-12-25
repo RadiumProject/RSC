@@ -1,0 +1,5 @@
+# Engine metadata tables: generated-style data, not hand-written code.
+src/gsc/engine/*_code.cpp
+src/gsc/engine/*_func.cpp
+src/gsc/engine/*_meth.cpp
+src/gsc/engine/*_token.cpp
